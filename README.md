@@ -43,15 +43,3 @@ i like work where correctness actually matters, so i test things hard. different
 </div>
 
 reverse engineering · debuggers & disassemblers · pe format · fuzzing & testing · anti-cheat design
-
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""></div>
-
-### contact
-
-<div align="center">
-
-<a href="https://andrewssocials.netlify.app"><img src="https://img.shields.io/badge/andrewssocials.netlify.app-05070d?style=for-the-badge&logo=apple&logoColor=a9cbff&labelColor=05070d" alt="website"></a>
-<a href="https://www.youtube.com/@NotAndreass"><img src="https://img.shields.io/badge/youtube-05070d?style=for-the-badge&logo=youtube&logoColor=a9cbff" alt="youtube"></a>
-<a href="https://discord.com/users/661123979129389066"><img src="https://img.shields.io/badge/discord-05070d?style=for-the-badge&logo=discord&logoColor=a9cbff" alt="discord"></a>
-
-</div>
