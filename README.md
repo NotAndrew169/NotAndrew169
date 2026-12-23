@@ -1,45 +1,5 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="andrew">
+<img src="assets/card.svg" width="100%" alt="andrew, hobby dev and programmer from austria. into anti-cheat, reverse engineering and windows internals. c++20, c#, rust and x86-64 assembly.">
 
 </div>
-
-<img src="assets/whoami.svg" width="100%" alt="whoami: andrew. c# and c++. into anti-cheat, reverse engineering and windows internals.">
-
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""></div>
-
-### about
-
-hey, i'm andrew. i build low-level tooling in c# and c++, mostly around game security: how anti-cheats decide what counts as a cheat, how people try to get around them, and how to close those gaps.
-
-i like work where correctness actually matters, so i test things hard. differential fuzzing, ci on every push, and reading the intel manual until it makes sense.
-
-**open to:** internships and junior roles in security, reverse engineering, anti-cheat, systems or tooling.
-
-<div align="center"><img src="assets/divider2.svg" width="100%" alt=""></div>
-
-### featured
-
-#### [dissect](https://github.com/NotAndrew169/dissect): x86-64 disassembler from scratch (c++20)
-
-- written from scratch in c++20 with no dependencies, decoding straight from the intel sdm tables
-- differentially fuzzed against [zydis](https://github.com/zyantific/zydis): **30m inputs, 0 mismatches**, plus 20m more in ci on every push
-- **found a decoding bug in zydis 4.1.1** (`67`-prefixed sib with rex.b and an r13d base drops the disp32), documented with a repro and a regression test
-- supports pe input (`--pe notepad.exe`) and raw hex, and failing inputs get uploaded from ci as reproducible byte strings
-
-<div align="center"><img src="assets/divider2.svg" width="100%" alt=""></div>
-
-### skills
-
-<div align="center">
-
-![C#](https://img.shields.io/badge/c%23-05070d?style=for-the-badge&logo=dotnet&logoColor=a9cbff)
-![C++](https://img.shields.io/badge/c++20-05070d?style=for-the-badge&logo=cplusplus&logoColor=a9cbff)
-![CMake](https://img.shields.io/badge/cmake-05070d?style=for-the-badge&logo=cmake&logoColor=a9cbff)
-![Windows](https://img.shields.io/badge/windows_internals-05070d?style=for-the-badge&logo=windows&logoColor=a9cbff)
-![x86](https://img.shields.io/badge/x86--64_asm-05070d?style=for-the-badge&logo=intel&logoColor=a9cbff)
-![GitHub Actions](https://img.shields.io/badge/github_actions-05070d?style=for-the-badge&logo=githubactions&logoColor=a9cbff)
-
-</div>
-
-reverse engineering · debuggers & disassemblers · pe format · fuzzing & testing · anti-cheat design
